@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 # Hi, I'm Afonso Henrique 👋
 
@@ -36,7 +37,7 @@ I believe in continuous learning, practical experience and writing code that sol
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,c,java" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,cpp,java" />
 </p>
 
 ### Frontend Development
@@ -62,7 +63,6 @@ I believe in continuous learning, practical experience and writing code that sol
 
 <p>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Make-6D4AFF?style=for-the-badge&logo=make&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
@@ -78,10 +78,17 @@ I believe in continuous learning, practical experience and writing code that sol
 
 ---
 
-## 📊 GitHub Statistics
+## 🤝 Connect With Me
+
+I'm always interested in connecting with developers, learning from new experiences and exploring opportunities to collaborate.
+
+- **LinkedIn:** [Afonso Henrique](https://www.linkedin.com/in/afonso-araujo-8ab810369/)
+- **GitHub:** [@araujo1901mx](https://github.com/araujo1901mx)
+
+---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=araujo1901mx&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+*Always learning. Always building. Always improving.*
 
-<img height="165" src="https://github-readme-stats.ver"
+</div>
