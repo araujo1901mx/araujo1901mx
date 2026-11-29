@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Afonso Henrique 👋
+# Hi, I'm Afonso Araujo 👋
 
 ### Software Developer | Automation Analyst | Information Systems Student
 
