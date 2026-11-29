@@ -84,4 +84,4 @@ I believe in continuous learning, practical experience and writing code that sol
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=araujo1901mx&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
 
-<img height="165" src="https://github-readme-stats.ver
+<img height="165" src="https://github-readme-stats.ver"
