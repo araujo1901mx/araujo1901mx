@@ -12,6 +12,14 @@ Building software, automating processes and turning ideas into practical solutio
 
 </div>
 
+<div align="center">
+
+### 💻 Technologies
+
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp,html,css,react,angular,nodejs,express,docker,git,github,vscode&perline=8" />
+
+</div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -32,41 +40,7 @@ I believe in continuous learning, practical experience and writing code that sol
 
 ---
 
-## 🛠️ Technologies & Tools
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,cpp,java" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,angular" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases & Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" />
-</p>
-
-### Automation & Integrations
-
-<p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-</p>
-
----
 
 ## 🚀 What I'm Working On
 
